@@ -1,11 +1,7 @@
 import mongoose from 'mongoose';
-import dotenv from 'dotenv';
 
-dotenv.config();
-const userDb = process.env.NOMGODB_USER;
-const passwordDb = process.env.NOMGODB_PASSWORD;
-const uri=`mongodb+srv://${userDb}:${passwordDb}@projects.iuz7uy9.mongodb.net/?appName=projects
-`
+const uri='mongodb+srv://leviek777:lQWWYaYG5I6B4Yxj@projects.iuz7uy9.mongodb.net/?appName=projects'
+
 mongoose.connect(uri, {
   useNewUrlParser: true,
   useUnifiedTopology: true
