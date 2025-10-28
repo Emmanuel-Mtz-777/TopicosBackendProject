@@ -7,7 +7,7 @@ const projectSchema = new Schema({
   startDate: { type: Date, required: true },
   endDate: { type: Date, required: true },
   status: { type: String, enum: ['not started', 'in progress', 'completed'], default: 'not started' },
-  tasks: [{ type: Schema.Types.ObjectId, ref: 'Task' }],
+  tasks: [{ type: String }],
   createdAt: { type: Date, default: Date.now }
 });
 

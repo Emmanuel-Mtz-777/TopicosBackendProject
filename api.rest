@@ -15,12 +15,12 @@ POST http://localhost:3000/projects
 Content-Type: application/json
 
 {
-  "title": "Nuevo Proyecto",
-  "description": "Descripción del proyecto",
+  "title": "Backend topicos",
+  "description": "Desarrollo de API REST con Node.js",
   "startDate": "2025-10-28T00:00:00.000Z",
-  "endDate": "2025-11-28T00:00:00.000Z",
-  "status": "not started",
-  "tasks": []
+  "endDate": "2025-10-28T00:00:00.000Z",
+  "status": "completed",
+  "tasks": ["Diseñar la API", "Implementar endpoints", "Probar la API", "Desplegar la API"]
 }
 
 ###
