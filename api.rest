@@ -1,0 +1,52 @@
+### Obtener todos los proyectos
+GET http://localhost:3000/projects
+Accept: application/json
+
+###
+
+### Obtener un proyecto por ID
+GET http://localhost:3000/projects/
+Accept: application/json
+
+###
+
+### Crear un proyecto
+POST http://localhost:3000/projects
+Content-Type: application/json
+
+{
+  "title": "Nuevo Proyecto",
+  "description": "Descripción del proyecto",
+  "startDate": "2025-10-28T00:00:00.000Z",
+  "endDate": "2025-11-28T00:00:00.000Z",
+  "status": "not started",
+  "tasks": []
+}
+
+###
+
+### Actualizar un proyecto completo (PUT)
+PUT http://localhost:3000/projects/
+Content-Type: application/json
+
+{
+    "title": "Proyecto Actualizado",
+    "description": "Descripción actualizada",
+    "startDate": "2025-10-28T00:00:00.000Z",
+    "endDate": "2025-12-28T00:00:00.000Z",
+    "status": "in progress",
+    "tasks": []
+}
+
+###
+
+### Actualizar parcialmente un proyecto (PATCH)
+PATCH http://localhost:3000/projects/
+Content-Type: application/json
+
+{
+    "status": "completed"
+}
+
+### Eliminar un proyecto
+DELETE http://localhost:3000/projects/
